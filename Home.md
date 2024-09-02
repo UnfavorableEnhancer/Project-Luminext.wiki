@@ -1,12 +1,14 @@
-Welcome to the Project-Luminext wiki!
+Welcome to the Project Luminext contribution wiki!
 
-# Test
- ballballb
+There you'll find information about how to make mods for this game and how to contribute to this project development.
 
-# Test 2
-**hiiiiiiiiiiiiiiiiiiii**
+### Custom content
 
-## Test 3
-huh
+Custom skins - Main feature of this game
+Core mods - Change anything you want in the game structure
 
-## Test 4
+### Contribution
+
+Translation - Learn how to translate this game onto your cool language
+Coding - Style guide and general information about pull requesting to this project
+
