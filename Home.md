@@ -2,13 +2,13 @@ Welcome to the Project Luminext contribution wiki!
 
 There you'll find information about how to make mods for this game and how to contribute to this project development.
 
-### Custom content
+**Custom content**
 
 Custom skins - Main feature of this game
 
 Core mods - Change anything you want in the game structure
 
-### Contribution
+**Contribution**
 
 Translation - Learn how to translate this game onto your cool language
 
