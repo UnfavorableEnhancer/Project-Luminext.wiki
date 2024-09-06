@@ -5,13 +5,13 @@ There you'll find information about how to make mods for this game and how to co
 ** **
 **Making custom content**
 
-Custom skins - Main feature of this game
+[Custom skins](https://github.com/UnfavorableEnhancer/Project-Luminext/wiki/Custom-Skins) - Main feature of this game
 
-Core mods - Change anything you want in the game structure
+Core mods (WIP) - Change anything you want in the game structure
 
 ** **
 **Contributing to the project**
 
-Translation - Learn how to translate this game onto your cool language
+Translation (WIP) - Learn how to translate this game onto your cool language
 
-Coding - Style guide and general information about pull requesting to this project
+Coding (WIP) - Style guide and general information about pull requesting to this project
