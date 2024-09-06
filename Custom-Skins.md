@@ -105,6 +105,8 @@ In order to export your finished scenery to be used inside skin you need to do f
 
 While scripts are allowed to be included in scenes and do some cool stuff this way, on skin boot, game checks imported scene for having banned nodes and banned words inside all scripts. This is safety measure to ensure that no exploit or virus could be done this way.
 
+**Make sure to disable binary tokenization when exporting custom scenery with scripts! If scripts are tokenized game will not allow to boot the scenery, since its impossible to lookup tokenized scripts.**
+
 *You can find a list of all banned nodes and words here: https://github.com/UnfavorableEnhancer/Project-Luminext/blob/main/scripts/resources/skin_data.gd*
 
 ## Tricks and tips
