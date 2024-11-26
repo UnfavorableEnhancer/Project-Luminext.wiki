@@ -24,8 +24,6 @@ The amount of frames this animation will contain is calculated like this:
 You can change FPS of regular blocks and squares animations by changing numbers in frames below:
 ![animation1](https://github.com/user-attachments/assets/ef67121e-dac6-44d8-a2a2-755ef97aef6f)
 
-***And then you must reimport image in order to update animation FPS!***
-
 Regular blocks and squares animations are played in sync with music beat and timeline movement. You can change animation timing with blocks animation field, the following patterns are avaiable:
 - "Each beat" = Animations would play on each music beat (when timeline passes 2 blocks)
 - "Each 2 beats" = Animations would play on each second music beat (when timeline passes 4 blocks)
@@ -43,8 +41,6 @@ Except "Color order" and "Looping" options, blocks play animations with some del
 Project Luminext supports three video formats to be used as skin background: ".mp4" (h263/h264), ".webm" (VP8/VP9) and ".ogv" (Theora).
 
 ".mp4" or ".webm" video files are recommended to be used, since both formats provide pretty good quality with low space cost and can be easily optimized with extrenal tools.
-
-Using ".ogv" video files is not recommended, since Theora codec is very unefficient in general and is very hard to work with nowadays.
 
 ** **
 ## Custom background scenery
