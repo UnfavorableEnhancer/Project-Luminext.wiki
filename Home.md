@@ -12,6 +12,6 @@ Core mods (WIP) - Change anything you want in the game structure
 ** **
 **Contributing to the project**
 
-Translation (WIP) - Learn how to translate this game onto your cool language
+[Translating this game](https://github.com/UnfavorableEnhancer/Project-Luminext/wiki/Translating-this-game) - Learn how to translate this game onto your cool language you know well
 
 Coding (WIP) - Style guide and general information about pull requesting to this project
