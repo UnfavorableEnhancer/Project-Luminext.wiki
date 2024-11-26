@@ -14,7 +14,9 @@ You don't need to worry about translating graphical assets, since graphics trans
 When text lines are getting updated for whatever reason, in all avaiable translations text will be resetted to english version. This way everyone can easily notice updated line when new build releases and retranslate it.
 
 ## Adding new text lines
-When you add new feature to the game, it's good to place all new text lines, which player is gonna see, in translation file, so it could be properly translated by the community. It's not really important where new lines are placed, but they must be inside appropriate category at "keys" column, which is marked like "- some category name -". Between start of the new category and end of previous one should be placed one empty row to ease readability. This way you can add your own category for your new feature, if you feel that current ones doesn't fit.
+When you add new feature to the game, it's good to place all new text lines which player is gonna see in translation file, so it could be properly translated by the community. 
+
+It's not really important where new lines are placed, but they must be inside appropriate category at "keys" column, which is marked like "- some category name -". Between start of the new category and end of previous one should be placed one empty row to ease readability. This way you can add your own category for your new feature, if you feel that current ones doesn't fit.
 
 # Commiting changes
 
