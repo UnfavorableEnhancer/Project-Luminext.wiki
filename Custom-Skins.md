@@ -36,20 +36,15 @@ All special blocks animations are played on each music bar pass and this behavio
 Except "Color order" and "Looping" options, blocks play animations with some delay following this order: Red and Green -> White and Purple
 
 ** **
-## Video support
-
-Project Luminext supports three video formats to be used as skin background: ".mp4" (h263/h264), ".webm" (VP8/VP9) and ".ogv" (Theora).
-
-".mp4" or ".webm" video files are recommended to be used, since both formats provide pretty good quality with low space cost and can be easily optimized with extrenal tools.
-
-** **
 ## Custom background scenery
 
 Game supports loading custom scene from godot '.pck' file to use it as skin background. This allows to make complex in-engine animations and even do some cool stuff with scripts.
 
 ### Getting started
 
-If you want to create custom background scenery, you would need to download and install Godot 4.3 (without C# support) here: https://godotengine.org/download
+If you want to create custom background scenery, you would need to download Godot 4.3.1 from my fork here: https://github.com/UnfavorableEnhancer/godot/releases/tag/4.3.1-rc1-custom
+
+*In this fork I've fixed annoying animation keys snapping bug which is present in current official 4.3 godot release (this bug is already fixed in godot repo 4.3 branch and this fix soon should arrive in official Godot 4.3.1 release)*
 
 *Also for the first time it's recommended to download skin making templates archive above as it contains custom background scenery example project, which makes things way easier to understand!*
 
@@ -63,8 +58,6 @@ Then you create new godot project and create and save new scene inside. You can 
 
 Using that animation node you do your scenery animation. Animation can be any length but it must be set to be looping in order to work correctly.
 If you want to sync your animation to the music, you must manually align animation keys to song BPM. *(Length of single beat = 60 / BPM)*
-
-***There's currently a bug in godot which breaks animation editor if snapping is larger than 1 second. So make sure that snapping is lower than 1 second to make everything working! This bug is already fixed in godot engine master and should arrive in near engine update.***
 
 Also make sure to put RESET animations and tracks at the start of your animation, so your scene animation will properly reset when game restarts.
 Also note that custom scenery overlays both video and static background, so you can use video as background and then tie some cool animations to it via custom scenery.
