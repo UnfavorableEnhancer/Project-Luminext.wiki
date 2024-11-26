@@ -6,9 +6,9 @@ There are two main approaches for editing this file:
 2) If you have Visual Studio Code you can use [vscode-edit-csv](https://github.com/janisdd/vscode-edit-csv) plugin to easily edit translation .csv directly (good for adding brand new text lines)
 
 ## Making new translation
-New translation should be started right after last translated column.
-In first row of free column you must place your language locale code. You can find all language locale codes [here](https://docs.godotengine.org/en/stable/tutorials/i18n/locales.html).
-Then in rows below you write translated from english text following the style of original text line. You don't need to worry about translating graphical assets, since graphics translation is handled by devs and all graphical assets texts are already included in the translation file. If some required glyphs are missing, main game font is also updated with new glyphs on devs side, to ensure that game supports all languages properly.
+New translation should be started right after last translated column. In first row of free column you must place your language locale code. You can find all language locale codes [here](https://docs.godotengine.org/en/stable/tutorials/i18n/locales.html). Then in rows below you write translated from english text following the style of original text line. 
+
+You don't need to worry about translating graphical assets, since graphics translation is handled by devs and all graphical assets texts are already included in the translation file. If some required glyphs are missing, main game font is also updated with new glyphs on devs side, to ensure that game supports all languages properly.
 
 ## Updating existing translation
 When text lines are getting updated for whatever reason, in all avaiable translations text will be resetted to english version. This way everyone can easily notice updated line when new build releases and retranslate it.
